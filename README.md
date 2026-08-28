@@ -1,4 +1,4 @@
-# Number Plate Detection System
+ Number Plate Detection System
 
 A computer vision project for detecting vehicle number plates, reading plate text using OCR, and performing a preliminary assessment of plate condition.
 
