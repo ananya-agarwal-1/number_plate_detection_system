@@ -52,7 +52,7 @@ The detected plate is then processed using OCR preprocessing and EasyOCR to extr
 
 The system also performs a preliminary condition assessment using image-based signals such as blur, contrast, rust/corrosion, and OCR readability.
 
-For uncertain characters, the system can provide alternative character possibilities based on commonly confused character shapes.
+For uncertain characters, the system can provide alternative character possibilities based on commonly confused character shapes, if they are degraded.
 
 ## Current Limitations
 
